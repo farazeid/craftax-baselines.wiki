@@ -9,3 +9,7 @@
 2. Extend logging with our quantitative metrics
 3. Script end-to-end experiment pipeline for environment, algorithm, intrinsic motivation objective, logging, visualise results
 4. ...
+
+# Related Works
+
+Refer to [Papers](../Papers)
